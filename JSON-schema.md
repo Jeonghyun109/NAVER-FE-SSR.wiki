@@ -190,7 +190,7 @@ Dynamite 곡정보
 ```
 
 샴고양이 인플루언서
-```
+```json
 {
 	"type": "influencer",
 	"title": "2020-2021 PGA",

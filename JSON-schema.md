@@ -190,36 +190,6 @@ Dynamite 곡정보
 ```
 
 샴고양이 인플루언서
-```json
-{
-	"type": "influencer",
-	"title": "2020-2021 PGA",
-	"sub-titles": [],
-	"tab-lists": [{
-		"title": "전체",
-		"url": "https://search.naver.com",
-		"selected": false
-	}, ...],
-	"middle-title": "20-21시즌",
-	"rankings": [
-		{
-			"name": "상금",
-			"list": [
-				{
-					"image": "https://image.naver.com/~~~",
-					"name": "2021 최애캐 안녕, 잘 지...",
-					"nation": "스페인",
-					"value": "$7,705,933"
-				}, ...
-			],
-			"more-url":"https://search.naver.com/~~~"
-		}
-	]
-}
-```
-
-
-샴고양이 인플루언서
 
 ```json
 {
@@ -257,5 +227,58 @@ Dynamite 곡정보
 		},
 		"fan-url": "http://fan.naver.com/~~~"
 	}, ...]
+}
+```
+
+샴고양이 뉴스
+
+```json
+{
+	"type": "news",
+	"news": [{
+		"title": "한효주, 점심 식당에서 만난 고양이...",
+		"url": "https://news.naver.com/~~~",
+		"image": "https://image.naver.com/~~~",
+		"description": "한효주 인스타그램 배우 ..."
+	},...],
+	"more-url": "https://news.naver.com.~~~"
+}
+```
+
+샴고양이 지식in
+
+```json
+{
+	"type": "kin",
+	"experts": [{
+		"image": "https://kin.naver.com/~~~",
+		"title": "똑DOGI강아지방문훈련",
+		"url": "https://kin.naver.com/~~~",
+		"label": "펫 관리",
+		"subtitle": "똑DOG한 음성통화~ 반려견 행...",
+		"star": 5.0,
+		"count": 991,
+		"time": 20,
+		"price": "40,000"
+	}]
+	"expert-more": "https://expert.naver.com/~~~",
+	"kins": [{
+		"title": "샴 고양이 부모님이랑, ...",
+		"url": "https://kin.naver.com/~~~",
+		"answer": {
+			"title": "얼음달",
+			"image": "https://image.naver.com/~~~",
+			"url": "https://kin.naver.com/~~~", //상위랑 주소같음
+			"description": "2021.11.11",
+			"talk-url": "https://talk.naver.com/~~~",
+		},
+		"clusters": [{
+			"title": "샴 고양이분양 받아 보신분? 첫 반료묘로...",
+			"url": "https://kin.naver.com/~~~",
+			"description": "2017.05.25"
+		}],
+		"tag": "부모님"
+	}],
+	"more-url": "https://kin.naver.com/~~"
 }
 ```

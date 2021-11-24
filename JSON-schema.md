@@ -188,3 +188,74 @@ Dynamite 곡정보
 	]
 }
 ```
+
+샴고양이 인플루언서
+```
+{
+	"type": "influencer",
+	"title": "2020-2021 PGA",
+	"sub-titles": [],
+	"tab-lists": [{
+		"title": "전체",
+		"url": "https://search.naver.com",
+		"selected": false
+	}, ...],
+	"middle-title": "20-21시즌",
+	"rankings": [
+		{
+			"name": "상금",
+			"list": [
+				{
+					"image": "https://image.naver.com/~~~",
+					"name": "2021 최애캐 안녕, 잘 지...",
+					"nation": "스페인",
+					"value": "$7,705,933"
+				}, ...
+			],
+			"more-url":"https://search.naver.com/~~~"
+		}
+	]
+}
+```
+
+
+샴고양이 인플루언서
+
+```json
+{
+	"type": "influencer",
+	"tab-lists": [{
+		"title": "전체",
+		"subtitle": "27명",
+		"image": "https://image.naver.com/~~",
+		"url": "https://search.naver.com"
+	}, ...],
+	"influencers": [{
+		"title": "유언님",
+		"subtitles": [{
+				"title": "펫 전문블로거",
+				"highlighted": true
+		}, ...],
+		"keywords": [{
+			"title": "블로그 이웃 5,200+",
+			"highlighted": true
+		}],
+		"keyword-details": [{
+			"key": "대표 반려동물",
+			"value": "제페니스 스피츠 반려중 (2014년생)"
+		}],
+		"images": [{
+			"image": "http://naver.com/~~~",
+			"url": "http://naver.com/~~~"
+		}],
+		"description": {
+			"title": "태국 왕실묘 출신 샴 고양이 ...",
+			"url": "https://blog.naver.com/~~~",
+			"description-text": "이번에 소개하는 고양이 품종은 ...",
+			"more-text": "유언님의 참여 콘텐츠 3개 더보기 >",
+			"more-url": "http://search.naver.com/~~~"
+		},
+		"fan-url": "http://fan.naver.com/~~~"
+	}, ...]
+}
+```

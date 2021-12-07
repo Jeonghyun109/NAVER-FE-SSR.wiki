@@ -282,3 +282,15 @@ Dynamite 곡정보
 	"more-url": "https://kin.naver.com/~~"
 }
 ```
+
+에러
+
+```
+{
+      "type": "error",
+      "title": "에러가 발생했습니다."
+      "subtitle": "잘못된 키워드입니다."
+
+
+}
+```

@@ -1,4 +1,7 @@
 '독립일기 함께 많이보는 웹툰' 키워드에 대한 JSON 입니다.
+
+keyword 에는 검색 키워드, order 에는 render 되는 섹션들의 순서가 담겨있으며, mainCard, view, news 에는 크롤링한 데이터가 들어가있습니다.
+
 ```json
 {
    "keyword":"독립일기 함께 많이보는 웹툰",

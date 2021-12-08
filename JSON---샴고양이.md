@@ -1,4 +1,7 @@
-샴고양이 JSON입니다.
+샴고양이 키워드에 관한 JSON입니다.
+
+keyword 에는 검색 키워드, order 에는 render 되는 섹션들의 순서가 담겨있으며, mainCard, influencer, view, news 에는 크롤링한 데이터가 들어가있습니다.
+
 ```json
 {
    "keyword":"샴고양이",
